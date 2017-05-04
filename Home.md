@@ -13,4 +13,9 @@ The solutions are done in Javascript, using ES6.
 
 To run on windows, you should have installed node
 and ES6.
+
+To run, bring up a command terminal window,
+then at the command line type:
+
+    node myFile.js
 # 
