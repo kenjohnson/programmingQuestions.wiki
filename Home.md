@@ -13,7 +13,7 @@ The rest of the file is the solution to that problem.
 
 ## Languages used
 The solutions are done in Javascript, using ES6.  
-Starting in 2019, I have added solutions done in Python. 
+Starting in 2019, I have added solutions written in Python. 
 ## How to Run Javascript on Windows 
 You should have installed node and ES6.  
 To run, bring up a command terminal window,
